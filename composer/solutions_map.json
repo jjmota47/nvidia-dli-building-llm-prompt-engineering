@@ -1,0 +1,866 @@
+{
+  "schema": "dli-solutions-map/1",
+  "owner": "translation_web.json",
+  "languages": [
+    "en",
+    "zh",
+    "tw"
+  ],
+  "assessment_policy": "unchanged",
+  "mappings": [
+    {
+      "notebook": "1-Intro-to-Prompting/12-Hello-OpenAI.ipynb",
+      "cell_id": "1-Intro-to-Prompting/12-Hello-OpenAI:37",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "1-Intro-to-Prompting/12-Hello-OpenAI:39",
+        "1-Intro-to-Prompting/12-Hello-OpenAI:40",
+        "1-Intro-to-Prompting/12-Hello-OpenAI:41",
+        "1-Intro-to-Prompting/12-Hello-OpenAI:42"
+      ],
+      "solution_sha256": "ec6a8091ba2f0c5f2cc726ff7830cb1ab80eed406eb91a459d1640deab344d54",
+      "source_cells": [
+        {
+          "reference": "1-Intro-to-Prompting/12-Hello-OpenAI:39",
+          "sha256": "2a635f06d21f3945fb67597777566571465065b909ba332a6bea57d481b9d816"
+        },
+        {
+          "reference": "1-Intro-to-Prompting/12-Hello-OpenAI:40",
+          "sha256": "8b77e45e399dbca4aa24efe678734f5cd6b7140b5ff398d72c7b6125dcad6784"
+        },
+        {
+          "reference": "1-Intro-to-Prompting/12-Hello-OpenAI:41",
+          "sha256": "6ed0555ef14cc7ec38d913b03e93fdbde07cad97f6bc1b0d4d68ccc35d841a1c"
+        },
+        {
+          "reference": "1-Intro-to-Prompting/12-Hello-OpenAI:42",
+          "sha256": "b4b9e9ff8565fd810eac7dade836c057e1d914e39bc2f9f71d1a8ed2930a750c"
+        }
+      ]
+    },
+    {
+      "notebook": "1-Intro-to-Prompting/13-Hello-LangChain.ipynb",
+      "cell_id": "1-Intro-to-Prompting/13-Hello-LangChain:28",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "1-Intro-to-Prompting/13-Hello-LangChain:30",
+        "1-Intro-to-Prompting/13-Hello-LangChain:31"
+      ],
+      "solution_sha256": "e587bd141137d2081a9443eade337e4fb8371e8d98deadff8545b1e9538717bc",
+      "source_cells": [
+        {
+          "reference": "1-Intro-to-Prompting/13-Hello-LangChain:30",
+          "sha256": "8ff30d3aa31de43bf4db10b77f500fade383899ee74f99b106a199e65281f436"
+        },
+        {
+          "reference": "1-Intro-to-Prompting/13-Hello-LangChain:31",
+          "sha256": "f478732f64b4eb30f81a119110259e47a2d071f3ab2176501b3866aaf4389aff"
+        }
+      ]
+    },
+    {
+      "notebook": "1-Intro-to-Prompting/14-Streaming-and-Batching.ipynb",
+      "cell_id": "1-Intro-to-Prompting/14-Streaming-and-Batching:53",
+      "exercise_sha256": "d449675ba502bf7bff4493037ed45587ec0bdbb46077b235ea1ff3317a470b5b",
+      "sources": [
+        "1-Intro-to-Prompting/14-Streaming-and-Batching:56"
+      ],
+      "solution_sha256": "51c2180259ba04e107769bd57f0753df8b58ab0c45227953c14583571f7027f3",
+      "source_cells": [
+        {
+          "reference": "1-Intro-to-Prompting/14-Streaming-and-Batching:56",
+          "sha256": "15f3177a25062007a7ac165c8771ad2f61510460280b8a1c178c475f37076d1f"
+        }
+      ]
+    },
+    {
+      "notebook": "1-Intro-to-Prompting/15-Iterative-Prompting.ipynb",
+      "cell_id": "bca51e78",
+      "exercise_sha256": "c8ff6e220d18894496fc3ba49a0230c755a0ab1b6efbd77be7fc281260f2caf3",
+      "sources": [
+        "7d57b3f3",
+        "0f59c8aa"
+      ],
+      "solution_sha256": "828d5c85643d02f7154ec156cd48570531a3cc4173ffccfd03c0f7a88a28ef26",
+      "source_cells": [
+        {
+          "reference": "7d57b3f3",
+          "sha256": "cfa355dfd0378845dc96313992d6e7f49276bd70276c3af0f6d0ac746599e063"
+        },
+        {
+          "reference": "0f59c8aa",
+          "sha256": "e39b9e0a60d87b0af8089b599cc828a9d7f77960763f6245482f6c18c5ec26b4"
+        }
+      ]
+    },
+    {
+      "notebook": "1-Intro-to-Prompting/16-Prompt-Templates.ipynb",
+      "cell_id": "a41f0b81",
+      "exercise_sha256": "82cb874a6c89b5cc49b6a32377ca2ecbf2dd438dba2dce7c0394d82be32aeb27",
+      "sources": [
+        "819ffd41"
+      ],
+      "solution_sha256": "b73b1ab87930b390d5930d733850cdf1c70e0d49ed1518390a8043cfed3b4dbb",
+      "source_cells": [
+        {
+          "reference": "819ffd41",
+          "sha256": "983f547953a25de9240f597a89592e4f9de01625fbfef03dfda8be8aeafb297f"
+        }
+      ]
+    },
+    {
+      "notebook": "1-Intro-to-Prompting/16-Prompt-Templates.ipynb",
+      "cell_id": "62e4d12b",
+      "exercise_sha256": "4151203dfd923e87dd9a546408e3a609e0630234053652a49714c03574dc5cdf",
+      "sources": [
+        "491422de"
+      ],
+      "solution_sha256": "7dd9d34853adac70febae9695733f64f75036e6ac433a7ec31cffe8d8c0c56ee",
+      "source_cells": [
+        {
+          "reference": "491422de",
+          "sha256": "e448e1da942e2d0272885fc536496267218031000d7ca0b167863f996550d870"
+        }
+      ]
+    },
+    {
+      "notebook": "1-Intro-to-Prompting/16-Prompt-Templates.ipynb",
+      "cell_id": "6a8798e8",
+      "exercise_sha256": "74b8b4a72904a8d99c5c069b05e0d475a36e525b653e40b06c073f6e669792f2",
+      "sources": [
+        "29905756"
+      ],
+      "solution_sha256": "ea137a06d84c25341380e896f5c7ab2ee0472c668ce3ae228d799833e437e22f",
+      "source_cells": [
+        {
+          "reference": "29905756",
+          "sha256": "06303ef4743be0bdb29d1b7061f0745ce8ab03a35699108cce6859ad4d9260aa"
+        }
+      ]
+    },
+    {
+      "notebook": "1-Intro-to-Prompting/16-Prompt-Templates.ipynb",
+      "cell_id": "e93422b6",
+      "exercise_sha256": "780ea88635b261aac8ebecd6cf50df6426c3cf3b0c2e340d61d2d7bfc506f9dd",
+      "sources": [
+        "5c153647",
+        "4d4e2fef",
+        "d170f631"
+      ],
+      "solution_sha256": "d32e38ea8d5e7dfc0f8e64075868d0717359ad4cf2505ce34b96f0b9c937f5e0",
+      "source_cells": [
+        {
+          "reference": "5c153647",
+          "sha256": "9690b28d9473a7a0c14c940dc5205434a5e61da53126732ab763135f29f7a805"
+        },
+        {
+          "reference": "4d4e2fef",
+          "sha256": "a5a40c870d4ef537dfd3c4e38a476adfbc11329a38062ce1ea81ae0fb0d8919a"
+        },
+        {
+          "reference": "d170f631",
+          "sha256": "3404257a7922630b2ff14e2f77d5419082976e13a912133e8261db67672cf8ad"
+        }
+      ]
+    },
+    {
+      "notebook": "1-Intro-to-Prompting/16-Prompt-Templates.ipynb",
+      "cell_id": "5a7172a1",
+      "exercise_sha256": "61c24276c37e8d11700694a3c1d2615c9b420e686aed59a43d3f3394d6f1da54",
+      "sources": [
+        "cf7c80cd",
+        "0a2ca255",
+        "e37c3611"
+      ],
+      "solution_sha256": "911b9f32feb978230574f4ea85ba889836b9f0a5d58ff346c58d744188f3d515",
+      "source_cells": [
+        {
+          "reference": "cf7c80cd",
+          "sha256": "f7840e1e0b8a700fe193d11519458df9f5bfe415eb6b39a6e0f32d0f6e40e94e"
+        },
+        {
+          "reference": "0a2ca255",
+          "sha256": "ef78ac70e203369c8e043d40f348d1e5f82d95bf7e025ba1a305447d51ae75a1"
+        },
+        {
+          "reference": "e37c3611",
+          "sha256": "df5c9042e3156a42acb291e8c6fa2dc4d73c27ea2d29dfd7f062bb48b73d0a98"
+        }
+      ]
+    },
+    {
+      "notebook": "1-Intro-to-Prompting/16-Prompt-Templates.ipynb",
+      "cell_id": "7b093472",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "3854cd1a"
+      ],
+      "solution_sha256": "6acb6b897330b6bd6a0bb5645a91ce88e9ad6b20bf684ec5332fd4dc981989eb",
+      "source_cells": [
+        {
+          "reference": "3854cd1a",
+          "sha256": "b188dea3b4c0d36f7d21cea432dfba4b194ae87ec3ae64dc18a77e68447d40e5"
+        }
+      ]
+    },
+    {
+      "notebook": "2-Chains/21-LCEL.ipynb",
+      "cell_id": "1358cf95",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "6acadb0d",
+        "750e8635",
+        "2c83859f",
+        "24e1e044",
+        "bc65ed2e"
+      ],
+      "solution_sha256": "41879bc9f1048b7876cb2f356f599a76b31e2bf5b005ae969d04e44596ad7c40",
+      "source_cells": [
+        {
+          "reference": "6acadb0d",
+          "sha256": "5fbc8d8e0d87d1cc1e871ca48f046f85e238b7f20dc956f88a55a53dbc6644ee"
+        },
+        {
+          "reference": "750e8635",
+          "sha256": "d3999c444b36d537114c8e57362dea59e553578388fc17e44ceea94883476df4"
+        },
+        {
+          "reference": "2c83859f",
+          "sha256": "6f207421e50e3e4e40debd3446b689379e2e7780927036929debc94a678fa23d"
+        },
+        {
+          "reference": "24e1e044",
+          "sha256": "01691399f894df76cca931d35acc1a86ae9947cb108669a3ea8540b3207ca735"
+        },
+        {
+          "reference": "bc65ed2e",
+          "sha256": "e0a64d09040b7454d216f9cc39a3cad0ff2b325bd7ff2c7341068efa25bd0dcd"
+        }
+      ]
+    },
+    {
+      "notebook": "2-Chains/22-Runnable-Functions.ipynb",
+      "cell_id": "2-Chains/22-Runnable-Functions:36",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "2-Chains/22-Runnable-Functions:38"
+      ],
+      "solution_sha256": "16cfcb724269d19a147ac7587f464af59e638821d5d488754047e9ab1da1bba5",
+      "source_cells": [
+        {
+          "reference": "2-Chains/22-Runnable-Functions:38",
+          "sha256": "530f645ab18c126a0241dd03a4f37d3fe1e0db1d61e737e2fca72b51dcdfeae7"
+        }
+      ]
+    },
+    {
+      "notebook": "2-Chains/22-Runnable-Functions.ipynb",
+      "cell_id": "2-Chains/22-Runnable-Functions:55",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "2-Chains/22-Runnable-Functions:58",
+        "2-Chains/22-Runnable-Functions:60",
+        "2-Chains/22-Runnable-Functions:62"
+      ],
+      "solution_sha256": "df104f4426222e4eb375179349d84689ba324d91575aaf74a9cc787ac4d5fe24",
+      "source_cells": [
+        {
+          "reference": "2-Chains/22-Runnable-Functions:58",
+          "sha256": "a45d5e7d2a81f7cdc07183c70e44e42aa65c9d434cd853383f168af4980f7d4d"
+        },
+        {
+          "reference": "2-Chains/22-Runnable-Functions:60",
+          "sha256": "112557860d9194014b2de888b063b8d16000b43c97bf50515e34a4b3c324b83f"
+        },
+        {
+          "reference": "2-Chains/22-Runnable-Functions:62",
+          "sha256": "5da6883f872ca2695111c3d040953d9fac354e5178ee80aa3211ae5e21a2180c"
+        }
+      ]
+    },
+    {
+      "notebook": "2-Chains/23-Combining-Chains.ipynb",
+      "cell_id": "bf8791e7",
+      "exercise_sha256": "204e3a27c38130d0fd2d9c37ff5b38633d394e137e29cdbd019aaaf8bee24de8",
+      "sources": [
+        "6d55c2b0",
+        "1dc53cd7",
+        "ef17e725"
+      ],
+      "solution_sha256": "89dbe0006b12650a9c9befc6fce3ed83894c72d1de0e489a4eefd82d526095e3",
+      "source_cells": [
+        {
+          "reference": "6d55c2b0",
+          "sha256": "ed150aa5d3c6bddcd305c030ab225bab6fa32a2958c5664a3f659dc9b7f52d7b"
+        },
+        {
+          "reference": "1dc53cd7",
+          "sha256": "a45d5e7d2a81f7cdc07183c70e44e42aa65c9d434cd853383f168af4980f7d4d"
+        },
+        {
+          "reference": "ef17e725",
+          "sha256": "05d924ec78c42dd2e11364e6d6b3aa85d628a1dab7e0878b79b8ee5f7445d51a"
+        }
+      ]
+    },
+    {
+      "notebook": "2-Chains/23-Combining-Chains.ipynb",
+      "cell_id": "d55681f9",
+      "exercise_sha256": "2aaa66191a7542290be58e38bdc0520369a4101e2d1bef1713ae144308029a63",
+      "sources": [
+        "6a4ffaf8",
+        "254fdd7f"
+      ],
+      "solution_sha256": "e224c7d1a4e8fc357c74a19fb5f32803fec3c4792613db1f75d3524be36959d9",
+      "source_cells": [
+        {
+          "reference": "6a4ffaf8",
+          "sha256": "eb6a6fd162fec18ef5d2096ba74e86343b98f07c38c0ad03026eca9e65b0af80"
+        },
+        {
+          "reference": "254fdd7f",
+          "sha256": "3d680c2288ea2deba6017d955a4c771bb1c72f37add045696d0a659a8d75fefe"
+        }
+      ]
+    },
+    {
+      "notebook": "2-Chains/23-Combining-Chains.ipynb",
+      "cell_id": "3567f5dd",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "f89866f5"
+      ],
+      "solution_sha256": "522951bc2d66a2eb131af626c81d1dc99cb420c916a03c01452c0f9ea72fe040",
+      "source_cells": [
+        {
+          "reference": "f89866f5",
+          "sha256": "1541134fe25f9bc8186d4251b57e8c3374e9e2f33b1094d46f54ff9288b4152a"
+        }
+      ]
+    },
+    {
+      "notebook": "2-Chains/24-Parallel-Chains.ipynb",
+      "cell_id": "387c73bc",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "f74a8fc5"
+      ],
+      "solution_sha256": "02659d96d50ca77a08b66d6e0e6ae53806977025315e39e4e03a692e446dec89",
+      "source_cells": [
+        {
+          "reference": "f74a8fc5",
+          "sha256": "3c54051e3ae8bf68567ce28552a70432c92cc5128c166cc8f5475a6ef9a73435"
+        }
+      ]
+    },
+    {
+      "notebook": "2-Chains/24-Parallel-Chains.ipynb",
+      "cell_id": "98c86af0",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "1d7ea0ec"
+      ],
+      "solution_sha256": "fcf74d9ae4eefb1d6c3f829293a0bf093fd1de2f642bc20245145713cf67311b",
+      "source_cells": [
+        {
+          "reference": "1d7ea0ec",
+          "sha256": "4a460e0eac5cab7b3ed0d9e45518a72fbdeae89ccfcba56c1e8db441a6ea9443"
+        }
+      ]
+    },
+    {
+      "notebook": "2-Chains/24-Parallel-Chains.ipynb",
+      "cell_id": "f11d50a0",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "982c364f"
+      ],
+      "solution_sha256": "ead37445f8eab87cf1843b00e7fc8b99f6e079b30867e4e365bae6a92ca8aaab",
+      "source_cells": [
+        {
+          "reference": "982c364f",
+          "sha256": "1ff17309c7843836068e6afb1ad04daf3ac02103ab681deff1027c01933cdc27"
+        }
+      ]
+    },
+    {
+      "notebook": "2-Chains/24-Parallel-Chains.ipynb",
+      "cell_id": "53794b9d",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "58154b0c"
+      ],
+      "solution_sha256": "d4a0aac6ecad68303ff958409fbe56f1f3af18e57526690a3feb34d4088c545e",
+      "source_cells": [
+        {
+          "reference": "58154b0c",
+          "sha256": "87770b8eea060cb0f60a0e101d82cdd1440a0a2d24dd25dbacf7b772be84fb01"
+        }
+      ]
+    },
+    {
+      "notebook": "2-Chains/24-Parallel-Chains.ipynb",
+      "cell_id": "f48af078",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "4954ae9d"
+      ],
+      "solution_sha256": "b3d5e5770232b65765815b06e88ec75cefacdd75080ff6e8de1bec06ba1c4429",
+      "source_cells": [
+        {
+          "reference": "4954ae9d",
+          "sha256": "df4a45042b97b0e8bfe996e5e6df1321d8183ba38f22d5b72d6f0f656727d425"
+        }
+      ]
+    },
+    {
+      "notebook": "3-Prompting-With-Messages/31-Human-and-AI-Messages.ipynb",
+      "cell_id": "ec7c7832",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "ae992417",
+        "7ed71339",
+        "b1f17345",
+        "e1d1eab6"
+      ],
+      "solution_sha256": "e95997a9cbedb9184f686c0adadbcae89e2631a8b81af8c13d9ea7bb3d9b7cec",
+      "source_cells": [
+        {
+          "reference": "ae992417",
+          "sha256": "0764f7f24760d70c8d1feae6da34ae76343b7e634be3bb56fe5200a12ec8837e"
+        },
+        {
+          "reference": "7ed71339",
+          "sha256": "a45d5e7d2a81f7cdc07183c70e44e42aa65c9d434cd853383f168af4980f7d4d"
+        },
+        {
+          "reference": "b1f17345",
+          "sha256": "5b7cd86e712b80f37ff3d0f2ebf117eeece92c6a160e6dfb349708e5b1620d6e"
+        },
+        {
+          "reference": "e1d1eab6",
+          "sha256": "8a7518c48dbb6d86f7888d0ddfca9047708136152bf810ee0e9ce0f1d4788b0a"
+        }
+      ]
+    },
+    {
+      "notebook": "3-Prompting-With-Messages/32-Few-Shot-Prompting.ipynb",
+      "cell_id": "31033d42",
+      "exercise_sha256": "7a4dbeb7ae93843555e41750cef993ef3ee231cc501c53402366ccccc81f31ad",
+      "sources": [
+        "54bcf7b2"
+      ],
+      "solution_sha256": "42abf5a9d501341144efb73563d4d2098713343cf6dea8f1afc008e28f3820c1",
+      "source_cells": [
+        {
+          "reference": "54bcf7b2",
+          "sha256": "12b1308a79f5171374d7233b8181a11963afde8e41f14c85e6f55928a774e102"
+        }
+      ]
+    },
+    {
+      "notebook": "3-Prompting-With-Messages/33-System-Message.ipynb",
+      "cell_id": "f2a2e6a9",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "7dd356d8",
+        "9a4bc14e",
+        "41645da9",
+        "2e3b7752",
+        "bab17a3a",
+        "904c46d0"
+      ],
+      "solution_sha256": "fcddfc38aa04a14cfa86d5dea1f6a3ffa08b47bff30179e5262a694d833743c2",
+      "source_cells": [
+        {
+          "reference": "7dd356d8",
+          "sha256": "a5ba19e0cd2a55d4a6f95a61e6a9a58a5cdf29d098b54e6f0a48b160a5c5b1d0"
+        },
+        {
+          "reference": "9a4bc14e",
+          "sha256": "0115f44d1d186a1a442e2865e075c6b07e0cad2a8e73cc595c4cce3f27de6ae8"
+        },
+        {
+          "reference": "41645da9",
+          "sha256": "d3a6859918af9b204b6ffe3359365435a114e0b36f5ddb89174267ee203831bf"
+        },
+        {
+          "reference": "2e3b7752",
+          "sha256": "7596a4ca7500dba4177f81330194c7b648573a31395fdfe5bc2b5be316de87e9"
+        },
+        {
+          "reference": "bab17a3a",
+          "sha256": "20e4483f77791e055bcc29453a9b4a058515b4e59598f3688cb48923a0efab55"
+        },
+        {
+          "reference": "904c46d0",
+          "sha256": "f22d56547a582f4d60e6e9243994d5b272c46b74eb85227052644d5880e64e1d"
+        }
+      ]
+    },
+    {
+      "notebook": "3-Prompting-With-Messages/34-Chain-of-Thought.ipynb",
+      "cell_id": "ae7faf05",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "d4d8837b",
+        "6b48820a",
+        "f64209cc"
+      ],
+      "solution_sha256": "69deedf7eec7a2e7e55539e88568e4a5ce26973fa5841b45136c50721ca76310",
+      "source_cells": [
+        {
+          "reference": "d4d8837b",
+          "sha256": "65f16c4047e84569378ba3ff3af9d70c479c28858e636604df90592fc1bde8ef"
+        },
+        {
+          "reference": "6b48820a",
+          "sha256": "c26a4f25af6941727aaf2485c27f6629c1fc793472420e03e5d6157cb1deb20a"
+        },
+        {
+          "reference": "f64209cc",
+          "sha256": "24874545bc118bdf967e91a9cd317f502a140cfe31b74b61caa22401f8fc806a"
+        }
+      ]
+    },
+    {
+      "notebook": "3-Prompting-With-Messages/35-Reasoning-Models.ipynb",
+      "cell_id": "3-Prompting-With-Messages/35-Reasoning-Models:73",
+      "exercise_sha256": "6d89187cfcdf6be9ce2991360478dcfee802db80e863a0d51df633a97cb7e93c",
+      "sources": [
+        "3-Prompting-With-Messages/35-Reasoning-Models:75"
+      ],
+      "solution_sha256": "51f3f5c2a903387fe0e9261177efa3fa9ef7fcda46ca7902e15a8b4f70801e35",
+      "source_cells": [
+        {
+          "reference": "3-Prompting-With-Messages/35-Reasoning-Models:75",
+          "sha256": "fe13d70213e375ff850862c4124670d3341e07507aa2d687b97d04f3618a3743"
+        }
+      ]
+    },
+    {
+      "notebook": "3-Prompting-With-Messages/36-Chatbots.ipynb",
+      "cell_id": "9bb0cbe1",
+      "exercise_sha256": "da228c3beb1705a12f260e6ce74ab0c576761a25c0052c6744476285baad039b",
+      "sources": [
+        "d27f30cf"
+      ],
+      "solution_sha256": "b126bf01854e3bb4d94036183160d398c3de06e2e63fb23a34aaf7aa30df405b",
+      "source_cells": [
+        {
+          "reference": "d27f30cf",
+          "sha256": "de3d0be9cfd0329135ae0a9ad5bd2bcb81155aea8d1189133dbc9f480e699514"
+        }
+      ]
+    },
+    {
+      "notebook": "4-Structured-Output/41-Structured-Output.ipynb",
+      "cell_id": "6b07051e",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "a2e1d2ec",
+        "885e4a4d",
+        "d4943356"
+      ],
+      "solution_sha256": "c9ce9970d4ee1c46e6593a6a52ee4cb50fda5e1138e35f6e919b0262ec6c2e46",
+      "source_cells": [
+        {
+          "reference": "a2e1d2ec",
+          "sha256": "9ab2e20111c0cb583e4e866233580dc3323b3415b97bdbaba8d477d769a4f946"
+        },
+        {
+          "reference": "885e4a4d",
+          "sha256": "3a8175d4c9f197fd8f9a8a5c0dfa0f9bde7ddc83a1006fd02a73f685665dd6f4"
+        },
+        {
+          "reference": "d4943356",
+          "sha256": "e038d26f20ea6289dde8e135e3370a747e07e1b49bbb089b41293f7a9d9bdae0"
+        }
+      ]
+    },
+    {
+      "notebook": "4-Structured-Output/42-Pydantic.ipynb",
+      "cell_id": "3ca8d7dd",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "c4f345d3",
+        "62dec37d",
+        "39b163a7",
+        "5aad6027",
+        "caeee00f",
+        "5093383f"
+      ],
+      "solution_sha256": "3743f7cbfde366491b7e57fdf48f3211a78b7b3d7e3066819801037892537bd7",
+      "source_cells": [
+        {
+          "reference": "c4f345d3",
+          "sha256": "c5adc91457a0943b6436fe1ec671e97956ddfd6f838fa5252aec0e6765072769"
+        },
+        {
+          "reference": "62dec37d",
+          "sha256": "e0ad83537bdd020c6086e00618ddf2f2d176e52f7e052ef3fb4585ca3fd99494"
+        },
+        {
+          "reference": "39b163a7",
+          "sha256": "2edf3bb999c1a5a6e01139810abb698a93d1c9c26f57adb2edde8489e0f2ba58"
+        },
+        {
+          "reference": "5aad6027",
+          "sha256": "604f336d00243701cb992b0c094d937d5b63be64e5432542170a33c899247f93"
+        },
+        {
+          "reference": "caeee00f",
+          "sha256": "01b9f99baae80ec974fd6dac8271ef842345c2862f9699fa3f4f1c75416a9654"
+        },
+        {
+          "reference": "5093383f",
+          "sha256": "f8657f162bab25a1d122ff0006500cf1c65da9b3030f5a4a1d3a387671b19c32"
+        }
+      ]
+    },
+    {
+      "notebook": "4-Structured-Output/43-Document-Tagging.ipynb",
+      "cell_id": "4bbfb4ef",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "dc50c8c9"
+      ],
+      "solution_sha256": "40b9ca3a7b0b57f5570f90fd0c994ed42cee3f0aa12070cf51b5e815f0b2f753",
+      "source_cells": [
+        {
+          "reference": "dc50c8c9",
+          "sha256": "942fee9b51a1cdff58f623f9ab46ecf7ea64bbf838d1013efbe5ac9b8d9f43af"
+        }
+      ]
+    },
+    {
+      "notebook": "4-Structured-Output/43-Document-Tagging.ipynb",
+      "cell_id": "510df4e6",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "7ad5eacb"
+      ],
+      "solution_sha256": "2c15864033a95c46f3199a7aeb456a737ba881f501f34c52c36ab75f66ed2e71",
+      "source_cells": [
+        {
+          "reference": "7ad5eacb",
+          "sha256": "c893c010d4bc08a93101e4be0edb7941f5daeb02c48526cc5c655585cafeee32"
+        }
+      ]
+    },
+    {
+      "notebook": "4-Structured-Output/43-Document-Tagging.ipynb",
+      "cell_id": "4698bd94",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "fdd4349a"
+      ],
+      "solution_sha256": "433fd29567acf2fd6e8373d8ad2de58254fdb21c8f666677eb2e6de111cc80ce",
+      "source_cells": [
+        {
+          "reference": "fdd4349a",
+          "sha256": "2fbabc8e90e15c8671ff544fde9b47a3e939db9160bd4c289793cde03dd6d581"
+        }
+      ]
+    },
+    {
+      "notebook": "4-Structured-Output/43-Document-Tagging.ipynb",
+      "cell_id": "e4a40052",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "028cd9c7"
+      ],
+      "solution_sha256": "d027961ee8f9620c720e12f6a0ca72ab61ab703adb6c66b26139b4605c30c8c0",
+      "source_cells": [
+        {
+          "reference": "028cd9c7",
+          "sha256": "abbbd2cc6959831d44cebfd7bcc97baeabf2f42b13db057887c54038f0cdcc1e"
+        }
+      ]
+    },
+    {
+      "notebook": "4-Structured-Output/43-Document-Tagging.ipynb",
+      "cell_id": "2b9751bc",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "049f7c4f"
+      ],
+      "solution_sha256": "ec5185d1b728159c8cac9322e0f2d97c317994b0006e671faf5b6126f43bac88",
+      "source_cells": [
+        {
+          "reference": "049f7c4f",
+          "sha256": "d552b94f559da32a9fcda78fec4c64bb8faf0f204bba8b969500080c6173dc53"
+        }
+      ]
+    },
+    {
+      "notebook": "4-Structured-Output/43-Document-Tagging.ipynb",
+      "cell_id": "53ca4c3d",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "38ef6b79"
+      ],
+      "solution_sha256": "3421ed552a2d5404ff6cc52f175dda800d2f74479094905c7c5c889637377d57",
+      "source_cells": [
+        {
+          "reference": "38ef6b79",
+          "sha256": "1735697453fc88d102aedfb5314a94ae4f8a1eea0db0661d6204281113126c6f"
+        }
+      ]
+    },
+    {
+      "notebook": "5-Tools/51-Tool-Calling.ipynb",
+      "cell_id": "073dfe61",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "9b84f065",
+        "279feefd"
+      ],
+      "solution_sha256": "393e4d602768587a93e19d865f53faecdfc5e10967ca05d4e5e8e6691cb20c7e",
+      "source_cells": [
+        {
+          "reference": "9b84f065",
+          "sha256": "487320dbf627f8958064dd186ff12da3ae731813480e9c5e72f1d38652296197"
+        },
+        {
+          "reference": "279feefd",
+          "sha256": "88a4679e47dbaf634572e504bcc421d4c3420b5fb29a5801ac401e1d71c95730"
+        }
+      ]
+    },
+    {
+      "notebook": "5-Tools/51-Tool-Calling.ipynb",
+      "cell_id": "b4a05fd6",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "1c838504",
+        "58bbd254"
+      ],
+      "solution_sha256": "69cc40516c38cd4c0977861012e482cffad3f208cf4996ebf82faaf08870755b",
+      "source_cells": [
+        {
+          "reference": "1c838504",
+          "sha256": "ed3ebe2f30d347fd21ebd4e394d55cd4d363ca7940b82c8d4b588f0931a40c78"
+        },
+        {
+          "reference": "58bbd254",
+          "sha256": "7b3e1e9ea3e199f8e7f9971dd96c672ace4ae7c58098e3356ae1f1eb26a04f7a"
+        }
+      ]
+    },
+    {
+      "notebook": "5-Tools/52-Agents.ipynb",
+      "cell_id": "9c87f50c",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "88687404",
+        "1b6992b0"
+      ],
+      "solution_sha256": "40a52553c7a9682808cbd742b9ec4f0092860b1fc2c2ee52dd2eaa61a4ab6d5d",
+      "source_cells": [
+        {
+          "reference": "88687404",
+          "sha256": "58b47bfd5e455c54fa48342193b2bed9720b7f97d6a1035066ba89300c1cb6e3"
+        },
+        {
+          "reference": "1b6992b0",
+          "sha256": "85265b2e3ddab5cd941066f0f99f56a632b786d33092bb6cd488b5881bee2fca"
+        }
+      ]
+    },
+    {
+      "notebook": "5-Tools/52-Agents.ipynb",
+      "cell_id": "9d076731",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "f1481155",
+        "d540a625"
+      ],
+      "solution_sha256": "1241443dfca855cfc0dfa9759f3e5936bc95023217d5e22bcc4274be8523b54f",
+      "source_cells": [
+        {
+          "reference": "f1481155",
+          "sha256": "8c77dc7e0205320eb626623574bc3df1aad6453e6dee9e0c3d650732f694d7f0"
+        },
+        {
+          "reference": "d540a625",
+          "sha256": "e7050be124cf721fbebdfd511805918f95e9d53473088a8ee44e23bbcab6eb3f"
+        }
+      ]
+    },
+    {
+      "notebook": "5-Tools/52-Agents.ipynb",
+      "cell_id": "82e7f08c",
+      "exercise_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sources": [
+        "d4d648f9"
+      ],
+      "solution_sha256": "74d315e536e897420faef7229a5bbb39585333e62d177a7fa2b407385e822cf1",
+      "source_cells": [
+        {
+          "reference": "d4d648f9",
+          "sha256": "bab82e77b0db8893ac18e1724afd55182d3e7bc6e5f5f39c5806c956567c40cc"
+        }
+      ]
+    },
+    {
+      "notebook": "3-Prompting-With-Messages/36-Chatbots.ipynb",
+      "cell_id": "c7b9418f",
+      "exercise_sha256": "1de0dd2e49123bf393b607bf08e1ade40c00372356d0fdeb0a1b44c1001cb9d0",
+      "sources": [
+        "c7b9418f"
+      ],
+      "source_cells": [
+        {
+          "reference": "c7b9418f",
+          "sha256": "1de0dd2e49123bf393b607bf08e1ade40c00372356d0fdeb0a1b44c1001cb9d0"
+        }
+      ],
+      "solution_sha256": "4939bc44ee9b8eed0c0beebe48c4e2224ef1bc8dc49d66ab9076f498830b1b2b"
+    }
+  ],
+  "open_workspaces": [
+    {
+      "notebook": "1-Intro-to-Prompting/15-Iterative-Prompting.ipynb",
+      "target_cell_index": 75,
+      "target_cell_id": "b3a0d511",
+      "action": "leave-unfilled",
+      "rationale": "Alternative address workspace; fill71 before equality test73."
+    },
+    {
+      "notebook": "2-Chains/24-Parallel-Chains.ipynb",
+      "target_cell_index": 85,
+      "target_cell_id": "8aeadf6f",
+      "action": "leave-unfilled",
+      "rationale": "Umbrella; walkthrough fills91/97/103/109/116. Duplicating full chain doubles calls."
+    },
+    {
+      "notebook": "3-Prompting-With-Messages/36-Chatbots.ipynb",
+      "target_cell_index": 65,
+      "target_cell_id": "ab833efa",
+      "action": "leave-unfilled",
+      "rationale": "Alternative workspace; replace incomplete class62."
+    },
+    {
+      "notebook": "4-Structured-Output/43-Document-Tagging.ipynb",
+      "target_cell_index": 39,
+      "target_cell_id": "cddc02f5",
+      "action": "leave-unfilled",
+      "rationale": "Umbrella; walkthrough owns all schemas and chain. Moving only final invocation here lacks schema dependencies."
+    },
+    {
+      "notebook": "5-Tools/52-Agents.ipynb",
+      "target_cell_index": 97,
+      "target_cell_id": "99d4889e",
+      "action": "leave-unfilled",
+      "rationale": "Umbrella; earlier chain uses arithmetic agent, and required new system_message112 is not defined yet. Use walkthrough102/116/129."
+    },
+    {
+      "notebook": "6-Assessment/61-Assessment.ipynb",
+      "target_cell_index": 32,
+      "target_cell_id": "c6607809",
+      "action": "leave-unfilled",
+      "rationale": "Never fill assessment; learner-owned work."
+    }
+  ]
+}

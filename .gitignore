@@ -1,0 +1,7 @@
+﻿dli_backup_*.tar.gz
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.env
